@@ -1,0 +1,320 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <!--The <head> element contains metadata about the document, such as its title, character encoding, and links to stylesheets.-->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HTML + CSS self assessment</title>
+    <meta
+      name="description"
+      content="HTML and CSS practice page about HTML tags, SEO, CSS box model, font sizes, and positioning."
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!--navbar-->
+    <nav>
+      <h2>HTML + CSS Practice</h2>
+      <!--<ul> means unordered list-->
+      <!--<li> means list item-->
+      <ul>
+        <li><a href="#html-tags">HTML Tags</a></li>
+        <li><a href="#seo">SEO</a></li>
+        <li><a href="#grid">Grid</a></li>
+        <li><a href="#css-practice">CSS Practice</a></li>
+      </ul>
+    </nav>
+
+    <!--main content-->
+    <main>
+      <!--main header-->
+      <h1>HTML and CSS Self-Assessment</h1>
+
+      <!--section 1-->
+      <section id="html-tags">
+        <h2>10 Most Useful HTML Tags</h2>
+
+        <p>
+          HTML tags help organize the content of a webpage. These are 10 tags
+          that I think are useful for structuring and styling a webpage:
+        </p>
+        <!--<strong> - element indicates that its contents have strong importance, seriousness, or urgency. Browsers typically render the contents in bold type-->
+        <!--&lt; = "<" and &gt; = ">"-->
+        <!--<ol> means ordered list-->
+        <!--<li> means list item-->
+        <ol>
+          <li><strong>&lt;html&gt;</strong> - wraps the entire webpage.</li>
+          <li>
+            <strong>&lt;head&gt;</strong> - contains information about the page.
+          </li>
+          <li>
+            <strong>&lt;body&gt;</strong> - contains everything visible on the
+            webpage.
+          </li>
+          <li><strong>&lt;nav&gt;</strong> - creates a navigation area.</li>
+          <li>
+            <strong>&lt;main&gt;</strong> - contains the main content of the
+            webpage.
+          </li>
+          <li>
+            <strong>&lt;section&gt;</strong> - groups related content together.
+          </li>
+          <li>
+            <strong>&lt;h1&gt; to &lt;h6&gt;</strong> - creates headings. h6
+            maximum it can go.
+          </li>
+          <li><strong>&lt;p&gt;</strong> - creates paragraph text.</li>
+          <li><strong>&lt;div&gt;</strong> - creates a block container.</li>
+          <li><strong>&lt;span&gt;</strong> - creates an inline container.</li>
+        </ol>
+      </section>
+
+      <!--section 2-->
+      <section id="seo">
+        <h2>2. SEO Header Tags and Important Page Tags</h2>
+
+        <p>
+          SEO means Search Engine Optimization. It helps search engines and
+          users understand what a webpage is about. Good HTML headings make the
+          page easier to read and organize.
+        </p>
+
+        <h3>Important tags for SEO:</h3>
+
+        <ul>
+          <li>
+            <strong>&lt;title&gt;</strong> - This gives the webpage a title. It
+            appears in the browser tab and helps describe the page.
+          </li>
+
+          <li>
+            <strong>&lt;meta name="description"&gt;</strong> - This gives a
+            short description of the webpage. It helps explain what the page is
+            about.
+          </li>
+
+          <li>
+            <strong>&lt;h1&gt;</strong> - This is the main heading of the page.
+            A beginner rule is to use one clear h1 for the main topic.
+          </li>
+
+          <li>
+            <strong>&lt;h2&gt;</strong> - This is used for main sections under
+            the h1. It helps organize the page into large topics.
+          </li>
+
+          <li>
+            <strong>&lt;h3&gt;</strong> - This is used for smaller sections
+            inside an h2 section. It helps organize details under a bigger
+            topic.
+          </li>
+
+          <li>
+            <strong>&lt;header&gt;</strong> - This can hold introductory
+            content, such as a logo, title, or navigation area.
+          </li>
+
+          <li>
+            <strong>&lt;nav&gt;</strong> - This holds navigation links and helps
+            users move around the website.
+          </li>
+
+          <li>
+            <strong>&lt;main&gt;</strong> - This holds the main content of the
+            page. It helps separate the main content from repeated content like
+            navbars and footers.
+          </li>
+        </ul>
+
+        <p>
+          SEO is not just about adding keywords. It is also about using clear
+          HTML structure so the page makes sense to users, browsers, and search
+          engines.
+        </p>
+      </section>
+
+      <!--section 3-->
+      <section id="grid">
+        <h2>3. 3x3 HTML Layout without table or CSS</h2>
+        <p>I used div elements for the rows and span elements for the cells.</p>
+        <!-- 
+        3x3 layout:
+        <div> is used for each row.
+        <span> is used for each item/cell inside the row.
+        -->
+        <div>
+          <span>[Row 1, Column 1]</span>
+          <span>[Row 1, Column 2]</span>
+          <span>[Row 1, Column 3]</span>
+        </div>
+
+        <div>
+          <span>[Row 2, Column 1]</span>
+          <span>[Row 2, Column 2]</span>
+          <span>[Row 2, Column 3]</span>
+        </div>
+
+        <div>
+          <span>[Row 3, Column 1]</span>
+          <span>[Row 3, Column 2]</span>
+          <span>[Row 3, Column 3]</span>
+        </div>
+      </section>
+
+      <!--section 4-->
+      <section id="css-practice">
+        <h2>4. CSS Practice</h2>
+        <h3>Box Model Gallery using CSS</h3>
+        <p>
+          The CSS box model includes the content, padding, border, and margin.
+          In the gallery, each box changes padding, border, and margin values.
+        </p>
+        <!-- 
+        Box model gallery:
+        Row 1 uses 0px.
+        Row 2 uses 5px.
+        Row 3 uses 10px.
+        The columns show padding, border, and margin.
+        -->
+        <div class="box-gallery">
+          <!--row 1: 0px examples-->
+          <div class="box-example padding-0">
+            <h4>Padding: 0px</h4>
+            <p>The text is very close to the border.</p>
+          </div>
+
+          <div class="box-example border-0">
+            <h4>Border: 0px</h4>
+            <p>This box has no visible border.</p>
+          </div>
+
+          <div class="box-example margin-0">
+            <h4>Margin: 0px</h4>
+            <p>This box has no outside space added.</p>
+          </div>
+
+          <!--row 2: 5px examples-->
+          <div class="box-example padding-5">
+            <h4>Padding: 5px</h4>
+            <p>The text has a little space inside.</p>
+          </div>
+
+          <div class="box-example border-5">
+            <h4>Border: 5px</h4>
+            <p>This box has a medium border.</p>
+          </div>
+
+          <div class="box-example margin-5">
+            <h4>Margin: 5px</h4>
+            <p>This box has a little space outside.</p>
+          </div>
+
+          <!--row 3: 10px examples-->
+          <div class="box-example padding-10">
+            <h4>Padding: 10px</h4>
+            <p>The text has more space inside.</p>
+          </div>
+
+          <div class="box-example border-10">
+            <h4>Border: 10px</h4>
+            <p>This box has a thick border.</p>
+          </div>
+
+          <div class="box-example margin-10">
+            <h4>Margin: 10px</h4>
+            <p>This box has more space outside.</p>
+          </div>
+        </div>
+
+        <!--Font Size List Using Inline Styling-->
+        <h3>Font Size List Using Inline Styling</h3>
+        <p>
+          This list uses the same text with six different font sizes. I used a
+          combination of absolute and relative CSS units.
+        </p>
+        <ul>
+          <li style="font-size: 12px">
+            Testing Testing Testing, this is sample text. Using 12px for small
+            notes or labels because px is a fixed unit.
+          </li>
+
+          <li style="font-size: 16px">
+            Testing Testing Testing, this is sample text. Using 16px for regular
+            paragraph text because it is a common readable size.
+          </li>
+
+          <li style="font-size: 1em">
+            Testing Testing Testing, this is sample text. Using 1em when I want
+            the text size to depend on the parent element.
+          </li>
+
+          <li style="font-size: 1.5em">
+            Testing Testing Testing, this is sample text. Using 1.5em when I
+            want text to be larger than the parent element.
+          </li>
+
+          <li style="font-size: 1rem">
+            Testing Testing Testing, this is sample text. Using 1rem when I want
+            the text size to depend on the root html element.
+          </li>
+
+          <li style="font-size: 120%">
+            Testing Testing Testing, this is sample text. Using 120% when I want
+            text to be slightly larger than the normal size.
+          </li>
+        </ul>
+
+        <!--positioning Examples-->
+        <h3>Creative Positioning Example</h3>
+
+        <p>
+          four CSS positioning options: static, relative, absolute, and fixed.
+        </p>
+
+        <div class="position-container">
+          <div class="position-static">
+            Static - This is the normal default position.
+          </div>
+
+          <div class="position-relative">
+            Relative - This box is moved slightly from its normal position.
+          </div>
+
+          <div class="position-absolute">
+            Absolute - This box is placed inside the position container.
+          </div>
+
+          <div class="position-sticky">
+            Sticky - This box sticks near the top when scrolling.
+          </div>
+        </div>
+
+        <div class="position-fixed">Fixed - This stays on the screen.</div>
+
+        <ul>
+          <li>
+            <strong>Static</strong> is useful when I want an element to stay in
+            the normal page flow.
+          </li>
+          <li>
+            <strong>Relative</strong> is useful when I want to move an element a
+            little from its normal spot.
+          </li>
+          <li>
+            <strong>Absolute</strong> is useful when I want to place an element
+            inside a parent container.
+          </li>
+          <li>
+            <strong>Fixed</strong> is useful when I want something to stay
+            visible on the screen while scrolling.
+          </li>
+        </ul>
+      </section>
+    </main>
+
+    <!--footer-->
+    <footer>
+      <p>HTML and CSS Practice Page</p>
+    </footer>
+  </body>
+</html>
